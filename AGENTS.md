@@ -30,4 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project rules
+- Keep the site palette in `src/styles.css` semantic tokens so color updates apply consistently across every page.
 - Agent details, listings, sales and awards live in `src/lib/site.ts`; pages read from it so updates happen in one place.

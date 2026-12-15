@@ -60,21 +60,22 @@
 
 :root {
   --radius: 0.25rem;
-  /* Warm ivory paper, deep forest ink, brushed brass */
+  /* Warm ivory paper, deep burgundy ink, brushed brass.
+   * Burgundy is provisional until the official Agency brand sample is supplied. */
   --background: oklch(0.975 0.01 85);
-  --foreground: oklch(0.24 0.025 160);
+  --foreground: #38121f;
   --card: oklch(0.99 0.006 85);
-  --card-foreground: oklch(0.24 0.025 160);
+  --card-foreground: var(--foreground);
   --popover: oklch(0.99 0.006 85);
-  --popover-foreground: oklch(0.24 0.025 160);
-  --primary: oklch(0.3 0.04 160);
+  --popover-foreground: var(--foreground);
+  --primary: #580f28;
   --primary-foreground: oklch(0.975 0.01 85);
   --secondary: oklch(0.93 0.018 80);
-  --secondary-foreground: oklch(0.24 0.025 160);
+  --secondary-foreground: var(--foreground);
   --muted: oklch(0.94 0.014 82);
-  --muted-foreground: oklch(0.48 0.02 150);
+  --muted-foreground: #765c65;
   --accent: oklch(0.7 0.1 72);
-  --accent-foreground: oklch(0.2 0.02 160);
+  --accent-foreground: var(--foreground);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.86 0.02 80);
@@ -82,7 +83,7 @@
   --ring: oklch(0.7 0.1 72);
 
   --brass: oklch(0.7 0.1 72);
-  --ink: oklch(0.22 0.03 160);
+  --ink: var(--primary);
   --ink-foreground: oklch(0.95 0.015 85);
   --stone: oklch(0.9 0.02 80);
 
@@ -100,11 +101,11 @@
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
   --sidebar: oklch(0.975 0.01 85);
-  --sidebar-foreground: oklch(0.24 0.025 160);
-  --sidebar-primary: oklch(0.3 0.04 160);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
   --sidebar-primary-foreground: oklch(0.975 0.01 85);
   --sidebar-accent: oklch(0.93 0.018 80);
-  --sidebar-accent-foreground: oklch(0.24 0.025 160);
+  --sidebar-accent-foreground: var(--foreground);
   --sidebar-border: oklch(0.86 0.02 80);
   --sidebar-ring: oklch(0.7 0.1 72);
 }
