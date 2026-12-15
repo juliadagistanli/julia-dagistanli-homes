@@ -59,6 +59,10 @@ function Index() {
             Julia Gulden Dagistanli pairs two decades of local market knowledge with a designer’s eye — so
             your property is priced, prepared and positioned to sell well.
           </p>
+          <p className="mt-6 animate-rise text-sm tracking-wide text-ink-foreground/80">
+            <span className="eyebrow mr-3 text-brass">Languages</span>
+            {agent.languages.join(" · ")}
+          </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Button asChild variant="brass" size="xl">
               <Link to="/contact">Request a home valuation</Link>

@@ -6,7 +6,7 @@ export const agent = {
   phoneHref: "tel:+12016795025",
   whatsapp: "https://wa.me/12016795025",
   license: "NJ License 0232776",
-  languages: ["English", "French", "Turkish"],
+  languages: ["English", "Turkish", "French"],
   brokerage: "The Agency Rutherford",
   base: "Rutherford, New Jersey",
   since: 2002,
