@@ -10,7 +10,7 @@ export const Route = createFileRoute("/contact")({
       { title: "Contact Julia Dagistanli | Rutherford NJ Real Estate Agent" },
       {
         name: "description",
-        content: "Contact Julia Gulden Dagistanli at The Agency Rutherford for help selling, buying, renting or investing in North Jersey real estate. Request a confidential home valuation.",
+        content: "Contact Julia Gulden Dagistanli at Rutherford | City West for help selling, buying, renting or investing in North Jersey real estate. Request a confidential home valuation.",
       },
       { property: "og:url", content: "https://juliadagistanli.com/contact" },
       { property: "og:title", content: "Contact Julia Dagistanli" },
@@ -54,6 +54,11 @@ function Contact() {
               {agent.phone}
             </a>
           </div>
+          <div>
+            <p className="eyebrow text-muted-foreground">Office</p>
+            <p className="mt-2 font-display text-2xl">{agent.office}</p>
+            <p className="mt-1 text-sm text-muted-foreground">{agent.officeAddress}</p>
+          </div>
           <div className="flex flex-wrap gap-4">
             <Button asChild variant="ink" size="xl">
               <a href={agent.consultationForm} target="_blank" rel="noreferrer">
@@ -84,7 +89,7 @@ function Contact() {
             </ul>
           </div>
           <p className="text-sm text-muted-foreground">
-            {agent.license} · {agent.brokerage}
+            {agent.license} · {agent.office}
           </p>
         </div>
       </div>

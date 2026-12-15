@@ -55,8 +55,12 @@ function About() {
               <dd>{agent.languages.join(", ")}</dd>
             </div>
             <div className="flex justify-between">
-              <dt className="text-muted-foreground">Brokerage</dt>
-              <dd>{agent.brokerage}</dd>
+              <dt className="text-muted-foreground">Office</dt>
+              <dd className="text-right">
+                {agent.office}
+                <br />
+                {agent.officeAddress}
+              </dd>
             </div>
           </dl>
         </div>
@@ -77,7 +81,7 @@ function About() {
             <p>
               Her work rests on a few steady principles: know the local market cold, price with strategy,
               market with care, negotiate with skill and keep clients informed at every step. Today, with{" "}
-              {agent.brokerage}, she pairs that local depth with a brokerage known for its marketing and
+              {agent.office}, she pairs that local depth with a brokerage known for its marketing and
               global reach.
             </p>
           </div>

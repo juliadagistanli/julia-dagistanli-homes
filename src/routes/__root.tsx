@@ -154,8 +154,16 @@ function RootComponent() {
     ],
     worksFor: {
       "@type": "Organization",
-      name: agent.brokerage,
+      name: agent.office,
       url: "https://www.theagencyre.com/agent/julia-gulden-dagistanli",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "46 Chestnut Street",
+        addressLocality: "Rutherford",
+        addressRegion: "NJ",
+        postalCode: "07070",
+        addressCountry: "US",
+      },
     },
     identifier: {
       "@type": "PropertyValue",

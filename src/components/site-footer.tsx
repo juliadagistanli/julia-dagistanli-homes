@@ -39,6 +39,14 @@ export function SiteFooter() {
             <br />
             Serving {agent.counties.join(", ")} Counties since {agent.since}.
           </p>
+          <div className="mt-8">
+            <p className="eyebrow text-brass">Office</p>
+            <p className="mt-2 text-sm text-ink-foreground/70">
+              {agent.office}
+              <br />
+              {agent.officeAddress}
+            </p>
+          </div>
         </div>
 
         <div className="space-y-3 text-sm">
@@ -77,8 +85,7 @@ export function SiteFooter() {
       <div className="border-t border-ink-foreground/15">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-6 py-6 text-xs text-ink-foreground/55 md:flex-row md:justify-between lg:px-10">
           <p>
-            {agent.name}, licensed real estate salesperson ({agent.license}), affiliated with{" "}
-            {agent.brokerage}.
+            {agent.name}, licensed real estate salesperson ({agent.license}) · {agent.office}
           </p>
           <p>Equal Housing Opportunity · © {new Date().getFullYear()} juliadagistanli.com</p>
         </div>
