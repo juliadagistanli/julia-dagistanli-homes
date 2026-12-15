@@ -16,7 +16,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3">
           <img
             src={agencyLogo.url}
             alt="The Agency"
@@ -26,11 +26,13 @@ export function SiteHeader() {
           />
           <Link to="/" className="group flex flex-col leading-none" onClick={() => setOpen(false)}>
             <span className="font-display text-2xl tracking-tight text-foreground">Julia Dagistanli</span>
-            <span className="eyebrow mt-1 text-[0.6rem] text-muted-foreground">Real Estate · Rutherford NJ</span>
+            <span className="mt-1 font-sans text-[0.55rem] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+              {agent.brokerage} {agent.office}
+            </span>
           </Link>
         </div>
 
-        <nav className="hidden items-center gap-10 md:flex">
+        <nav className="hidden items-center gap-7 lg:gap-10 md:flex">
           {nav.map((n) => (
             <Link
               key={n.to}
