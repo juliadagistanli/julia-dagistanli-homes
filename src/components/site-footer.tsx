@@ -39,15 +39,6 @@ export function SiteFooter() {
             <br />
             Serving {agent.counties.join(", ")} Counties since {agent.since}.
           </p>
-          <div className="mt-8">
-            <p className="eyebrow text-brass">Office</p>
-            <p className="mt-2 text-sm text-ink-foreground/50">{agent.brokerage}</p>
-            <p className="mt-1 text-sm text-ink-foreground/70">
-              {agent.office}
-              <br />
-              {agent.officeAddress}
-            </p>
-          </div>
         </div>
 
         <div className="space-y-3 text-sm">
@@ -62,6 +53,15 @@ export function SiteFooter() {
             Request a home value consultation
           </Link>
           <p className="pt-2 text-ink-foreground/60">Speaks {agent.languages.join(", ")}</p>
+          <div className="pt-6">
+            <p className="eyebrow text-brass">Office</p>
+            <p className="mt-2 text-sm text-ink-foreground/50">{agent.brokerage}</p>
+            <p className="mt-1 text-sm text-ink-foreground/70">
+              {agent.office}
+              <br />
+              {agent.officeAddress}
+            </p>
+          </div>
         </div>
 
         <div className="space-y-3 text-sm">
