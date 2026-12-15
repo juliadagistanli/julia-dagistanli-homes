@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { agent } from "@/lib/site";
+import agencyLogo from "@/assets/agency-logo.png.asset.json";
 
 const nav = [
   { to: "/about", label: "About" },
@@ -15,10 +16,19 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
-        <Link to="/" className="group flex flex-col leading-none" onClick={() => setOpen(false)}>
-          <span className="font-display text-2xl tracking-tight text-foreground">Julia Dagistanli</span>
-          <span className="eyebrow mt-1 text-[0.6rem] text-muted-foreground">Real Estate · Rutherford NJ</span>
-        </Link>
+        <div className="flex items-center gap-4">
+          <img
+            src={agencyLogo.url}
+            alt="The Agency"
+            width={1000}
+            height={1000}
+            className="h-11 w-11 shrink-0 object-cover"
+          />
+          <Link to="/" className="group flex flex-col leading-none" onClick={() => setOpen(false)}>
+            <span className="font-display text-2xl tracking-tight text-foreground">Julia Dagistanli</span>
+            <span className="eyebrow mt-1 text-[0.6rem] text-muted-foreground">Real Estate · Rutherford NJ</span>
+          </Link>
+        </div>
 
         <nav className="hidden items-center gap-10 md:flex">
           {nav.map((n) => (
