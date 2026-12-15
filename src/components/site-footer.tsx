@@ -46,6 +46,7 @@ export function SiteFooter() {
               <br />
               {agent.officeAddress}
             </p>
+            <p className="mt-1 text-sm text-ink-foreground/50">{agent.brokerage}</p>
           </div>
         </div>
 

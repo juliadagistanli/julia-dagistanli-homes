@@ -60,6 +60,8 @@ function About() {
                 {agent.office}
                 <br />
                 {agent.officeAddress}
+                <br />
+                {agent.brokerage}
               </dd>
             </div>
           </dl>

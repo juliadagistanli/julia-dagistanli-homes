@@ -58,6 +58,7 @@ function Contact() {
             <p className="eyebrow text-muted-foreground">Office</p>
             <p className="mt-2 font-display text-2xl">{agent.office}</p>
             <p className="mt-1 text-sm text-muted-foreground">{agent.officeAddress}</p>
+            <p className="mt-1 text-sm text-muted-foreground">{agent.brokerage}</p>
           </div>
           <div className="flex flex-wrap gap-4">
             <Button asChild variant="ink" size="xl">
