@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { agent } from "@/lib/site";
-import agencyLogo from "@/assets/agency-logo.png.asset.json";
+import agencyLogo from "@/assets/agency-logo.png";
 
 const nav = [
   { to: "/about", label: "About" },
@@ -18,10 +18,10 @@ export function SiteHeader() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
         <div className="flex items-center gap-3">
           <img
-            src={agencyLogo.url}
+            src={agencyLogo}
             alt="The Agency"
-            width={1000}
-            height={1000}
+            width={512}
+            height={512}
             className="h-11 w-11 shrink-0 object-cover"
           />
           <Link to="/" className="group flex flex-col leading-none" onClick={() => setOpen(false)}>
