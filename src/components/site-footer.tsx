@@ -41,12 +41,12 @@ export function SiteFooter() {
           </p>
           <div className="mt-8">
             <p className="eyebrow text-brass">Office</p>
-            <p className="mt-2 text-sm text-ink-foreground/70">
+            <p className="mt-2 text-sm text-ink-foreground/50">{agent.brokerage}</p>
+            <p className="mt-1 text-sm text-ink-foreground/70">
               {agent.office}
               <br />
               {agent.officeAddress}
             </p>
-            <p className="mt-1 text-sm text-ink-foreground/50">{agent.brokerage}</p>
           </div>
         </div>
 

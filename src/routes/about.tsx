@@ -57,11 +57,11 @@ function About() {
             <div className="flex justify-between">
               <dt className="text-muted-foreground">Office</dt>
               <dd className="text-right">
+                {agent.brokerage}
+                <br />
                 {agent.office}
                 <br />
                 {agent.officeAddress}
-                <br />
-                {agent.brokerage}
               </dd>
             </div>
           </dl>

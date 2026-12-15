@@ -8,7 +8,7 @@ export const agent = {
   license: "NJ License 0232776",
   languages: ["English", "Turkish", "French"],
   office: "Rutherford | City West",
-  brokerage: "The Agency Rutherford",
+  brokerage: "The Agency",
   officeAddress: "46 Chestnut Street, Rutherford, NJ 07070",
   officePhone: "201-939-7500",
   base: "Rutherford, New Jersey",
