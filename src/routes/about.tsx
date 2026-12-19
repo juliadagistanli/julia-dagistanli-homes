@@ -16,7 +16,7 @@ export const Route = createFileRoute("/about")({
       { property: "og:title", content: "About Julia Gulden Dagistanli" },
       {
         property: "og:description",
-        content: "Two decades of North Jersey real estate, local knowledge and design expertise.",
+        content: "24-plus years of North Jersey real estate, local knowledge and design expertise.",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -76,8 +76,8 @@ function About() {
 
           <div className="mt-12 space-y-6 text-lg leading-relaxed text-foreground/85">
             <p>
-              Julia has lived in Rutherford and practiced real estate here since {agent.since}. Over more
-              than twenty years she has guided homeowners, first-time buyers, landlords, tenants, relocating
+              Julia has lived in Rutherford and practiced real estate here since {agent.since}. With
+              24-plus years of experience, she has guided homeowners, first-time buyers, landlords, tenants, relocating
               families and investors through every kind of residential move in North Jersey.
             </p>
             <p>

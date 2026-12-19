@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { value: "20+", label: "Years in North Jersey real estate" },
+  { value: "24+", label: "Years in North Jersey real estate" },
   { value: "Top 1.5%", label: "RealTrends Verified, 2026" },
   { value: "13×", label: "NJ Monthly Five Star Award" },
   { value: "3", label: "Languages: English, French, Turkish" },
@@ -56,7 +56,7 @@ function Index() {
             <span className="italic">as they deserve.</span>
           </h1>
           <p className="mt-8 max-w-xl animate-rise text-lg text-ink-foreground/85">
-            Julia Gulden Dagistanli pairs two decades of local market knowledge with a designer’s eye — so
+            Julia Gulden Dagistanli pairs 24-plus years of local market knowledge with a designer’s eye — so
             your property is priced, prepared and positioned to sell well.
           </p>
           <p className="mt-6 animate-rise text-sm tracking-wide text-ink-foreground/80">
